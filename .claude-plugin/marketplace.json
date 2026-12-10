@@ -5,14 +5,14 @@
     "url": "https://hercules.app"
   },
   "metadata": {
-    "description": "Build apps and websites by chatting with AI, directly from Claude Code.",
-    "version": "1.0.0"
+    "description": "Build and manage custom business software with Hercules directly from Claude Code via MCP.",
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "hercules",
       "source": "./",
-      "description": "Hercules makes it easy to build apps and websites by chatting with AI",
+      "description": "Hercules builds the custom software your business runs on. Create, edit, and manage Hercules apps and agents via MCP.",
       "author": {
         "name": "Hercules",
         "url": "https://hercules.app"
@@ -24,6 +24,7 @@
         "mcp",
         "ai",
         "app-builder",
+        "business-software",
         "no-code"
       ]
     }
