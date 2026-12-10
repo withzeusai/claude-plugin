@@ -1,19 +1,20 @@
 {
   "name": "hercules",
-  "description": "Hercules makes it easy to build apps and websites by chatting with AI",
-  "version": "1.0.0",
+  "description": "Hercules builds the custom software your business runs on. Create, edit, and manage Hercules apps and agents via MCP.",
+  "version": "1.0.1",
   "author": {
     "name": "Hercules",
     "url": "https://hercules.app"
   },
   "homepage": "https://hercules.app",
-  "repository": "https://hercules.app/docs/hercules-mcp",
+  "repository": "https://github.com/withzeusai/claude-plugin",
   "license": "MIT",
   "keywords": [
     "hercules",
     "mcp",
     "ai",
     "app-builder",
+    "business-software",
     "no-code"
   ]
 }
